@@ -1,0 +1,14 @@
+{
+  "name": "username/rabbita_tailwindcss_template",
+  "version": "0.1.0",
+  "source": "src",
+  "preferred-target": "js",
+  "deps": {
+    "moonbit-community/rabbita": "0.11.3"
+  },
+  "readme": "README.mbt.md",
+  "repository": "",
+  "license": "Apache-2.0",
+  "keywords": [],
+  "description": ""
+}
