@@ -6,8 +6,8 @@ A MoonBit web app template using Rabbita, Tailwind CSS and Vite etc.
 
 | Requirement | Version |
 |-------------|---------|
-| **moonc** | v0.8.2|
-| **vite** | 8.0.0-beta.16 |
+| **moonc** | v0.8.2 |
+| **vite** | 8.0.0-beta |
 | **tailwindcss** | 4.2.1 |
 
 ## Deployment
